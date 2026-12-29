@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="أم التومات">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e0a3"/>
+      <stop offset=".45" stop-color="#d9b25f"/>
+      <stop offset="1" stop-color="#a9812f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#1b0d05"/>
+  <g fill="url(#g)">
+    <path d="M92 236 L92 108 L168 168 L256 76 L344 168 L420 108 L420 236 Z"/>
+    <rect x="88" y="252" width="336" height="56" rx="14"/>
+    <circle cx="92" cy="96" r="22"/>
+    <circle cx="256" cy="64" r="24"/>
+    <circle cx="420" cy="96" r="22"/>
+  </g>
+</svg>
